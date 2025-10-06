@@ -1,16 +1,13 @@
-## Hi there 👋
+# Halo, Saya Buniamin 👋
 
-<!--
-**buniaminwork-maker/buniaminwork-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Saya adalah seorang Calon Junior Web Developer yang bersemangat dalam mempelajari HTML, CSS, dan JavaScript.
 
-Here are some ideas to get you started:
+### 🚀 Tentang Saya
+- **🎯 Tujuan:** Mencari peluang untuk menerapkan keterampilan dasar dalam proyek nyata.
+- **📚 Saat ini sedang belajar:JavaScript atau Python
+- **🔗 Kontak:https://www.linkedin.com/in/buni-amin-105349373?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+- **📧 Email buniamin.work@gmail.com
+ Proyek Terbaru
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Saya akan segera mengunggah proyek pertama saya di sini! Silakan cek kembali di tab Repositories saya.
+
