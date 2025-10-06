@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Halaman Web Pertama Saya</title>
+</head>
+<body>
+    <h1>Halo Dunia!</h1>
+    <p>Ini adalah proyek HTML pertama saya, dibuat sebagai bagian dari proses belajar saya sebagai calon Web Developer.</p>
+    <p>Saya akan terus meng-update file ini seiring kemajuan saya.</p>
+</body>
+</html>
